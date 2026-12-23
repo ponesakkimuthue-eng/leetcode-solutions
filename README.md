@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/0001-two-sum) |
 | [1408-string-matching-in-an-array](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
+| [2733-neither-minimum-nor-maximum](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
 ## Hash Table
 |  |
 | ------- |
@@ -36,4 +37,8 @@
 |  |
 | ------- |
 | [1408-string-matching-in-an-array](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
+## Sorting
+|  |
+| ------- |
+| [2733-neither-minimum-nor-maximum](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
 <!---LeetCode Topics End-->

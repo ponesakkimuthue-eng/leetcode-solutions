@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/0001-two-sum) |
+| [1408-string-matching-in-an-array](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,8 +27,13 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1408-string-matching-in-an-array](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## String Matching
+|  |
+| ------- |
+| [1408-string-matching-in-an-array](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
 <!---LeetCode Topics End-->

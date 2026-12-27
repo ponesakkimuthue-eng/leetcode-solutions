@@ -22,6 +22,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [3894-traffic-signal-color](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -31,6 +32,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1408-string-matching-in-an-array](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/1408-string-matching-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -43,4 +45,8 @@
 |  |
 | ------- |
 | [2733-neither-minimum-nor-maximum](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/2733-neither-minimum-nor-maximum) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ponesakkimuthue-eng/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
